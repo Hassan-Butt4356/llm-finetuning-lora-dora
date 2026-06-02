@@ -1,0 +1,40 @@
+# Virtual environment
+lora_env/
+venv/
+env/
+
+# Downloaded model weights (too large for git, ~8GB)
+models/
+
+# Training outputs (large files)
+output/
+
+# Generated data files
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# llama dependencies
+llama.cpp
+
+# training data
+*.pdf

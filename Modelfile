@@ -1,0 +1,8 @@
+FROM filepath\output\qwen3-finetuned.gguf
+
+PARAMETER temperature 0.7
+PARAMETER num_ctx 4096
+PARAMETER top_p 0.9
+PARAMETER repeat_penalty 1.1
+
+SYSTEM "You are a helpful AI assistant. Always respond in natural language unless the user explicitly asks for SQL."
